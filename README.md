@@ -1,6 +1,6 @@
 ## Hey there 👋
 
-I'm Nathan, a CISTech student at UT Dallas based in Dallas, TX.
+I'm Nathan, a CISTech student at UT Dallas based in Carrollton, TX.
 
 I mostly work on AI-powered tools, full-stack web apps, and financial tech — building things that solve real problems.
 
