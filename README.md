@@ -6,7 +6,7 @@ I mostly work on AI-powered tools, full-stack web apps, and financial tech — b
 
 I also use Python for automation and enjoy working across the stack from backend APIs to clean front-end UIs.
 
-This profile has projects I've built from scratch — no copy-paste templates. Everything here is something I can actually talk about.
+This profile has projects I've built 
 
 ---
 
