@@ -14,7 +14,7 @@ This profile has projects I've built
 
 - Python, JavaScript, SQL, C++, HTML/CSS
 - LlamaIndex, Gradio, Hugging Face
-- Git/GitHub, Google Colab, Jupyter Notebook
+- GitHub, Google Colab, Jupyter Notebook
 - AWS, SSMS, Tableau, Excel, JSFiddle
 - Databases: SQL Server, Oracle
 
@@ -33,3 +33,4 @@ This profile has projects I've built
 
 - 💼 [LinkedIn](https://linkedin.com/in/nathantsega)
 - 📧 nathantsegai46@gmail.com
+  📰 [Portfolio ](https://nateit1.github.io/Nathan-Portfolio-/nathan_tsegai_portfolio_pokedex-9-3.html)
