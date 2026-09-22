@@ -33,4 +33,4 @@ This profile has projects I've built
 
 - 💼 [LinkedIn](https://linkedin.com/in/nathantsega)
 - 📧 nathantsegai46@gmail.com
-- 📰 [Portfolio ](https://nateit1.github.io/Nathan-Portfolio-/nathan_tsegai_portfolio_pokedex-9-3.html)
+- 📰 [Portfolio ](https://nateit1.github.io/Nathan-Portfolio-/nathan_tsegai_portfolio_pokedex-9-3-3-3.html#/projects)
